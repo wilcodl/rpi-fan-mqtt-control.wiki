@@ -1,7 +1,21 @@
-### Set up MQTT broker
-Todo
+# Set up MQTT broker
+A MQTT broker is necessary to publish the data to. The one I use is Eclipse Mosquitto.
 
-### Install script on Raspberry Pi
+### Install locally
+https://mosquitto.org/download/
+
+See the download page for installation options
+
+### Install as Docker
+https://hub.docker.com/_/eclipse-mosquitto
+
+See this page how to run Mosquitto as an docker container. I use the simple install:
+
+```shell
+sudo docker run -d --name="mosquitto-mqtt" -p 1883:1883 -p 9001:9001 --restart always eclipse-mosquitto
+```
+
+# Install script on Raspberry Pi
 
 Install the required Python modules:
 
@@ -28,6 +42,6 @@ Make file executable
 chmod +x fan-*
 ```
 
-### Physical installation
+# Physical installation
 
 ![rPi-relay-fan](images/rpi_relay.jpg)
