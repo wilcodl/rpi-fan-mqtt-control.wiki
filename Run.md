@@ -18,6 +18,12 @@ python3 -u fan-mqtt.py > fan-mqtt.log &
 watch cat fan-mqtt.log
 ```
 
+Run as deamon at startup
+```shell
+sudo vi /etc/rc.local
+python3 -u /home/pi/rpi-fan-mqtt-control/fan-mqtt.py > /home/pi/rpi-fan-mqtt-control/fan-mqtt.log 2>&1 &
+```
+
 ### Test through MQTT
 https://mosquitto.org/download/
 
